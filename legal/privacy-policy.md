@@ -7,7 +7,7 @@
 
 ## What data we collect
 When you register and play as a Summoner, we collect and process the following categories of personal data:
-* **Account & Identity Data:** Username, email address, encrypted password, and date of birth (to verify that you meet the minimum age requirement of 14 years).
+* **Account & Identity Data:** Username, email address and encrypted password.
 * **Gameplay & Preference Data:** Your selected time zone (used to calculate daily bonus resets and cooldowns), match history, Trophies, Orbit tier, card collection, saved decks, Shards balance, and Trade logs.
 * **Technical & Usage Data:** IP address, browser type, device information, session identifiers, and interaction events collected via essential cookies, Google Tag Manager, and Google Analytics (subject to your cookie consent).
 * **Communication & CRM Data:** Records of your support requests, email verification status, referral invites, and communications managed through our Customer Relationship Management (CRM) system.
@@ -15,13 +15,13 @@ When you register and play as a Summoner, we collect and process the following c
 ## Why we use it
 We process your data under the General Data Protection Regulation (GDPR) based on the following legal grounds:
 * **Performance of a Contract (Art. 6(1)(b) GDPR):** To create and manage your Summoner account, authenticate logins, simulate Arena matches, process card Trades, calculate Season and Orbit rewards, and deliver transactional emails (such as account verification and password resets).
-* **Legal Obligation (Art. 6(1)(c) GDPR):** To verify age eligibility (14+) and comply with applicable Italian and European laws.
+* **Legal Obligation (Art. 6(1)(c) GDPR):** To comply with applicable Italian and European laws.
 * **Legitimate Interest (Art. 6(1)(f) GDPR):** To prevent cheating, multi-account abuse (such as invite bonus farming), and unauthorized access, as well as to maintain server security and troubleshoot technical issues.
 * **Consent (Art. 6(1)(a) GDPR):** To analyze portal traffic and user behavior through Google Analytics and Google Tag Manager, and to send optional game updates or promotional communications via our CRM.
 
 ## How long we keep it
 * **Active Account Data:** Retained for as long as your Summoner account remains active.
-* **Inactive or Deleted Accounts:** If you delete your account, your personal identifiers (email, date of birth, password) are erased or anonymized within 30 days. Anonymized match logs and historical leaderboard records may be retained to preserve the integrity of past Ranked Seasons and opponent match histories.
+* **Inactive or Deleted Accounts:** If you delete your account, your personal identifiers (email, password) are erased or anonymized within 30 days. Anonymized match logs and historical leaderboard records may be retained to preserve the integrity of past Ranked Seasons and opponent match histories.
 * **Analytics & CRM Logs:** Retained in accordance with our Cookie Policy and data retention schedules (up to 14 months for analytics data, unless you withdraw consent earlier).
 
 ## Who we share it with

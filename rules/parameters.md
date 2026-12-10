@@ -8,7 +8,7 @@ Status: **Decided**, `[TEST]` (decided, to be confirmed by tests), `[TBD]` (to b
 
 | Parameter | Value | Status | Rule |
 | --- | --- | --- | --- |
-| `ADVANTAGE_VALUE` | +3 ATK | `[TEST]` | FAC-02 |
+| `ADVANTAGE_VALUE` | +3 ATK | Decided | FAC-02 |
 
 ## Cards and rarities
 
@@ -24,6 +24,7 @@ Status: **Decided**, `[TEST]` (decided, to be confirmed by tests), `[TBD]` (to b
 | `ATK_SHARE_BAND_60` | 60% of the cards within ±10 points (35%–55%) | Decided | CARD-06 |
 | `ATK_SHARE_BAND_80` | 80% of the cards within ±15 points (30%–60%) | Decided | CARD-06 |
 | `ATK_SHARE_BAND_90` | 90% of the cards within ±20 points (25%–65%) | Decided | CARD-06 |
+| `ATK_SHARE_MEAN_TOLERANCE` | 1 point (44%–46%) | Decided | CARD-07 |
 | `WANDERER_DURATION_DAYS` | 7 | Decided | CARD-12, CARD-13 |
 
 ## Decks
@@ -50,8 +51,8 @@ Status: **Decided**, `[TEST]` (decided, to be confirmed by tests), `[TBD]` (to b
 | --- | --- | --- | --- |
 | `WIN_THRESHOLD_RANKED` | 30 Energy | Decided | MATCH-12 |
 | `WIN_THRESHOLD_FRIEND` | 30 Energy | Decided | MATCH-12 |
-| `WIN_THRESHOLD_QUICK` | 20 Energy | `[TEST]` | MATCH-12 |
-| `END_BONUS_PER_CARD` | 4 Energy | `[TEST]` | MATCH-14 |
+| `WIN_THRESHOLD_QUICK` | 20 Energy | Decided | MATCH-12 |
+| `END_BONUS_PER_CARD` | 4 Energy | Decided | MATCH-14 |
 | `REPLAY_RETENTION_DAYS` | 90 | Decided | MATCH-18 |
 
 ## Game modes
@@ -68,6 +69,7 @@ Status: **Decided**, `[TEST]` (decided, to be confirmed by tests), `[TBD]` (to b
 | `SHIELD_DURATION_HOURS` | 12 | Decided | MODE-19 |
 | `MAX_FRIENDS` | 100 | Decided | MODE-25 |
 | `MAX_PENDING_FRIEND_REQUESTS` | 10 | Decided | MODE-26 |
+| `MAX_PENDING_CHALLENGES_RECEIVED` | 10 | Decided | MODE-28 |
 
 Trophy range for the opponent search (MODE-12, MODE-13), decided:
 
@@ -85,13 +87,13 @@ Trophy range for the opponent search (MODE-12, MODE-13), decided:
 | `ELO_K` | 32 | Decided | RANK-04 |
 | `SEASON_LENGTH_WEEKS` | 4 | Decided | RANK-07 |
 | `SEASON_RESET_THRESHOLD` | 1000 Trophies | Decided | RANK-08 |
-| `SEASON_REWARD_ORBIT_1` | 1 × daily bonus | `[TEST]` | RANK-09 |
-| `SEASON_REWARD_ORBIT_2` | 3 × daily bonus | `[TEST]` | RANK-09 |
-| `SEASON_REWARD_ORBIT_3` | 6 × daily bonus | `[TEST]` | RANK-09 |
-| `SEASON_REWARD_ORBIT_4` | 10 × daily bonus | `[TEST]` | RANK-09 |
-| `ORBIT_REWARD_MULTIPLIER` | – | `[TBD]` | RANK-11 |
+| `SEASON_REWARD_ORBIT_1` | 1 × daily bonus | Decided | RANK-09 |
+| `SEASON_REWARD_ORBIT_2` | 3 × daily bonus | Decided | RANK-09 |
+| `SEASON_REWARD_ORBIT_3` | 6 × daily bonus | Decided | RANK-09 |
+| `SEASON_REWARD_ORBIT_4` | 10 × daily bonus | Decided | RANK-09 |
+| `ORBIT_REWARD_MULTIPLIER` | 2 | Decided | RANK-11 |
 
-Orbit thresholds (RANK-10), decided: Orbit 1 0–199, Orbit 2 200–499, Orbit 3 500–999, Orbit 4 1000 and more.
+Orbit thresholds and names (RANK-10), decided: Brink Orbit 0–199, Drift Orbit 200–499, Halo Orbit 500–999, Zenith Orbit 1000 and more.
 
 ## Trades
 
@@ -121,13 +123,13 @@ Slot probabilities (PACK-05), decided:
 
 | Parameter | Value | Status | Rule |
 | --- | --- | --- | --- |
-| `DAILY_BONUS` | – | `[TBD]` | ECO-04 |
-| `REGISTRATION_BONUS_MULTIPLIER` | – | `[TBD]` | ECO-06 |
-| `EMAIL_BONUS_MULTIPLIER` | – | `[TBD]` | ECO-07 |
-| `COMEBACK_BONUS_MULTIPLIER` | 3 | `[TEST]` | ECO-08 |
+| `DAILY_BONUS` | 100 Shards | Decided | ECO-04 |
+| `REGISTRATION_BONUS_MULTIPLIER` | 6 | Decided | ECO-06 |
+| `EMAIL_BONUS_MULTIPLIER` | 3 | Decided | ECO-07 |
+| `COMEBACK_BONUS_MULTIPLIER` | 3 | Decided | ECO-08 |
 | `COMEBACK_ABSENCE_DAYS` | 7 | Decided | ECO-08 |
 | `COMEBACK_INTERVAL_DAYS` | 30 | Decided | ECO-09 |
-| `INVITE_BONUS_MULTIPLIER` | – | `[TBD]` | ECO-10 |
-| `INVITE_MATCHES` | 10 | Decided | ECO-10 |
+| `INVITE_BONUS_MULTIPLIER` | 5 | Decided | ECO-10 |
+| `INVITE_OPPONENTS` | 10 | Decided | ECO-10 |
 | `TIMEZONE_CHANGE_DAYS` | 30 | Decided | ECO-05 |
 | `SHARDS_PER_EURO` | 200 | Decided | ECO-11 |

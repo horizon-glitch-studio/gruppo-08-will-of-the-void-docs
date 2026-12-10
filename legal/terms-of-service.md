@@ -6,7 +6,6 @@
 **Will of the Void** is a digital-only collectible card game developed and published by **Horizon Glitch Studio** ("we", "us", or "our"). By accessing the portal or creating an account, you agree to be bound by these Terms of Service. All official game mechanics, card rules, and terminology are governed by our official game ruleset.
 
 ## Your account
-* **Eligibility:** You must be at least **14 years old** to register an account. By creating an account and providing your date of birth, you confirm that you meet this requirement.
 * **Account Security:** You are responsible for keeping your login credentials confidential and for all activities performed under your Summoner profile.
 * **One Account Policy:** Each player may maintain only one active account. Creating multiple accounts to exploit registration, daily, comeback, or invite bonuses is strictly prohibited.
 * **Email Verification:** Certain portal features—including proposing or accepting card Trades and claiming specific rewards—require a verified email address.
@@ -18,7 +17,7 @@
 * **License to Virtual Items:** You do not own the underlying intellectual property of the cards, Packs, or Shards. We grant you a personal, non-exclusive, non-transferable, revocable license to use these virtual items within Will of the Void.
 
 ## Trades
-* **Card-Only Exchanges:** Summoners with a verified email and a collection meeting the minimum card threshold (at least 30 cards remaining after the exchange) may propose free card-for-card Trades.
+* **Card-Only Exchanges:** Summoners with a verified email and a collection meeting the minimum card threshold (at least 30 cards remaining after the exchange) may propose Trades with any number of cards on each side, gifts included.
 * **Restrictions:** Shards and **Wanderer** cards cannot be traded. A Trade executes atomically only when the recipient accepts it before expiration.
 * **No Real-Money Trading (RMT):** Buying, selling, or auctioning cards, accounts, or Trade offers for real-world currency or external items of value is strictly forbidden.
 

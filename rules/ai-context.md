@@ -59,7 +59,7 @@ See [factions.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the
 - Six elemental factions (Lava, Electro, Radio, Ice, Metal, Matte) and two inert ones (Gem, Noble Gas).
 - Every Elect card is a Gem, every Wanderer card is a Noble Gas. The other rarities hold the elemental factions.
 - Every elemental faction prevails over two factions, is overpowered by two and is even with one. Inert factions never give or receive an advantage.
-- A creature facing a faction it prevails over gets +3 ATK `[TEST]` for the whole clash. Advantages never change DEF.
+- A creature facing a faction it prevails over gets +3 ATK for the whole clash. Advantages never change DEF.
 - Factions differ only in their advantages, never in their statistics.
 
 | Faction | Prevails over |
@@ -89,7 +89,7 @@ See [cards-and-rarities.md](https://github.com/horizon-glitch-studio/gruppo-08-w
   | Wanderer | 32 |
 
 - Wanderer cards stay on board for 7 days, then leave for the memory archive: visible, not playable. A Summoner owns at most one copy of each.
-- The values of every card are in [card-set.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-docs/blob/main/rules/card-set.md) `[TBD]`.
+- The initial set has 100 cards: 66 in slot 1 and 34 in slot 2. Each elemental faction has 14 cards, Gem and Noble Gas 8 each. Every card and its values are in [card-set.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-docs/blob/main/rules/card-set.md).
 
 ## Decks
 
@@ -98,7 +98,7 @@ See [decks.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-vo
 - A deck has exactly 30 cards, at most 15 of the same elemental faction.
 - Limits on copies of the same card and on cards per rarity keep rare cards few: at most 8 Soldier, 3 Champion, 2 Elect and 1 Wanderer.
 - A deck holds only cards the Summoner owns and can play. The server checks it on every change and before every match; an invalid deck cannot be used.
-- Every Summoner receives the same starter deck at registration.
+- Every Summoner receives the same starter deck at registration: 30 cards, 5 for each elemental faction (2 copies of a Captive, 2 of a Conscript and 1 Soldier), with no Elect and no Wanderer card.
 - A defense deck is the deck used when others attack in Ranked.
 
 ## Match
@@ -109,8 +109,8 @@ See [match.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-vo
 - The two creatures clash in rounds and hit at the same time. Lost DEF is never restored; a creature with DEF 0 or less is defeated.
 - If only one creature is defeated, the other Summoner gains Energy equal to the DEF below 0. If both are defeated, nobody gains Energy.
 - The survivor stays with the DEF it has left; a Summoner whose creature was defeated deploys the next card.
-- The first to reach the win threshold wins: 30 Energy in Ranked and Friend, 20 in Quick `[TEST]`.
-- At deck exhaustion each Summoner gains 4 Energy `[TEST]` for every card left, the card in the Arena included; more Energy wins, equal Energy is a draw.
+- The first to reach the win threshold wins: 30 Energy in Ranked and Friend, 20 in Quick.
+- At deck exhaustion each Summoner gains 4 Energy for every card left, the card in the Arena included; more Energy wins, equal Energy is a draw.
 - The full match is saved; both Summoners can watch the replay for 90 days.
 
 ## Game modes
@@ -124,7 +124,8 @@ See [game-modes.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-t
 | Ranked | From a list of opponents with similar Trophies | Yes |
 
 - All modes are asynchronous and use the same match rules.
-- In Friend and Quick, against an opponent without a valid defense deck the match becomes a challenge, which expires after 48 hours.
+- In Friend and Quick, against an opponent without a valid defense deck or with automatic defense off the match becomes a challenge, which expires after 48 hours. Automatic defense is a setting of the Summoner, on by default.
+- A Summoner can have at most 10 pending challenges received, Friend and Quick together.
 - Ranked is always instant: both Summoners need a valid defense deck. Attack limits stop farming; a shield protects Summoners who receive many attacks.
 
 ## Ranking
@@ -132,8 +133,8 @@ See [game-modes.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-t
 See [ranking.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-docs/blob/main/rules/ranking.md).
 
 - Trophies follow the Elo system and change only in Ranked. They never go below 0.
-- Seasons last 4 weeks. At the end, Trophies above 1000 are halved toward 1000 and Summoners who played Ranked in the season receive Shards by Orbit.
-- Four Orbits by Trophies: 0–199, 200–499, 500–999, 1000 and more.
+- Seasons last 4 weeks. At the end, Trophies above 1000 are halved toward 1000 (a half is rounded up) and Summoners who played Ranked in the season receive Shards by Orbit.
+- Four Orbits by Trophies: Brink Orbit (0–199), Drift Orbit (200–499), Halo Orbit (500–999), Zenith Orbit (1000 and more). The first time in a season a Summoner reaches a higher Orbit, they receive 2 × daily bonus.
 
 ## Trades
 
@@ -156,5 +157,5 @@ See [packs.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-vo
 See [economy.md](https://github.com/horizon-glitch-studio/gruppo-08-will-of-the-void-docs/blob/main/rules/economy.md).
 
 - Shards are the only currency and are spent only on packs. They cannot be traded.
-- In phase 1 Shards are only earned: daily, registration, comeback, invite and ranking rewards, all multiples of the daily bonus `[TBD]`.
+- In phase 1 Shards are only earned, all as multiples of the daily bonus (100 Shards): daily bonus, the first time the Summoner is on the platform each day; registration 6 ×; email verification 3 ×; comeback after 7 days without activity 3 ×; invite 5 ×, once the invited Summoner has verified their email and played against 10 different opponents; season rewards 1 to 10 ×; Orbit reward 2 ×.
 - From phase 2 (month 13 after launch) Shards can also be bought: 200 Shards for 1 €.

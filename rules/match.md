@@ -33,10 +33,10 @@ A match is a battle between two decks. The server simulates it from start to end
   | --- | --- | --- |
   | Ranked | 30 Energy | `WIN_THRESHOLD_RANKED` |
   | Friend | 30 Energy | `WIN_THRESHOLD_FRIEND` |
-  | Quick | 20 Energy `[TEST]` | `WIN_THRESHOLD_QUICK` |
+  | Quick | 20 Energy | `WIN_THRESHOLD_QUICK` |
 
 - **MATCH-13** If no Summoner has reached the threshold and a Summoner has to deploy a card but has none left, the match ends by deck exhaustion.
-- **MATCH-14** At deck exhaustion, each Summoner gains 4 Energy (`END_BONUS_PER_CARD`) `[TEST]` for every card they still have, the card in the Arena included. The Summoner with more Energy wins.
+- **MATCH-14** At deck exhaustion, each Summoner gains 4 Energy (`END_BONUS_PER_CARD`) for every card they still have, the card in the Arena included. The Summoner with more Energy wins.
 - **MATCH-15** If both Summoners end with the same Energy, the match is a draw.
 - **MATCH-16** The end bonus only decides who has more Energy. Going past the win threshold with the bonus does not count as a win by threshold.
 - **MATCH-17** A match has no turn limit.

@@ -4,12 +4,14 @@ Documentation of **Will of the Void**, a digital collectible card game developed
 
 ## Structure
 
-| Path      | Contents                                                 |
-| --------- | -------------------------------------------------------- |
-| README.md | Index and repository rules                               |
-| rules/    | Brief, lore, glossary, rules, ai-context.md              |
-| delivery/ | Slides, final documentation, screenshots                 |
-| DGS/      | Everything DGS: brand, communication, strategy, business |
+| Path      | Contents                                                       |
+| --------- | -------------------------------------------------------------- |
+| README.md | Index and repository rules                                     |
+| rules/    | Brief, lore, glossary, rules, ai-context.md                    |
+| delivery/ | Client proposal, final presentation, brand book, cards catalog |
+| DGS/      | Everything DGS: brand, communication, strategy, business       |
+| assets/   | Logo                                                           |
+| legal/    | Privacy policy, cookie policy, terms of service                |
 
 ## Repository rules
 

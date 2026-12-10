@@ -37,8 +37,8 @@ The same rules apply to every faction, elemental and inert.
   - 90% of the cards within 20 points (`ATK_SHARE_BAND_90`, 25% to 65%).
 
   The remaining cards can be anywhere, as long as CARD-02 holds.
-- **CARD-07** The average ATK share of all the cards of a faction must be the center. When the values of the cards, which are whole numbers, do not allow it exactly, the difference must be as small as possible.
-- **CARD-08** The backoffice checks CARD-02, CARD-03, CARD-06 and CARD-07 whenever a card is created or edited.
+- **CARD-07** The average ATK share of all the cards of a faction must be within 1 point of the center (`ATK_SHARE_MEAN_TOLERANCE`), from 44% to 46%.
+- **CARD-08** The backoffice checks CARD-02 and CARD-03 whenever a card is created or edited, and refuses a change that takes a faction further from CARD-06 or CARD-07.
 
 ## Collection
 
