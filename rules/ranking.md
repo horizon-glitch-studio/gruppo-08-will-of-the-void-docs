@@ -18,7 +18,7 @@ Summoners are ranked by Trophies, which only Ranked matches change. Play is spli
 ## Seasons
 
 - **RANK-07** A season lasts 4 weeks (`SEASON_LENGTH_WEEKS`).
-- **RANK-08** At the end of a season, every Summoner above 1000 Trophies (`SEASON_RESET_THRESHOLD`) is reset to 1000 + (Trophies − 1000) / 2. Summoners at 1000 Trophies or below keep their Trophies.
+- **RANK-08** At the end of a season, every Summoner above 1000 Trophies (`SEASON_RESET_THRESHOLD`) is reset to 1000 + (Trophies − 1000) / 2, rounded to the nearest whole number (a half is rounded up). Summoners at 1000 Trophies or below keep their Trophies.
 - **RANK-09** At the end of a season, every Summoner who played at least one Ranked match in it receives a reward in Shards. The reward depends on the Orbit at the end of the season, before the reset, and is a multiple of the daily bonus (see [economy.md](economy.md)):
 
   | Orbit | Reward | Parameter |
@@ -34,16 +34,12 @@ Summoners are ranked by Trophies, which only Ranked matches change. Play is spli
 
   | Orbit | Trophies | Name |
   | --- | --- | --- |
-  | 1 | 0–199 | – |
-  | 2 | 200–499 | – |
-  | 3 | 500–999 | – |
-  | 4 | 1000 and more | – |
+  | 1 | 0–199 | Brink Orbit |
+  | 2 | 200–499 | Drift Orbit |
+  | 3 | 500–999 | Halo Orbit |
+  | 4 | 1000 and more | Zenith Orbit |
 
-  `[TBD]` Orbits names.
-
-- **RANK-11** The first time in a season that a Summoner reaches an Orbit higher than their current one, they receive a reward in Shards.
-
-  `[TBD]` Amount of the reward (`ORBIT_REWARD_MULTIPLIER`).
+- **RANK-11** The first time in a season that a Summoner reaches an Orbit higher than their current one, they receive a reward of 2 × daily bonus (`ORBIT_REWARD_MULTIPLIER`, see [economy.md](economy.md)).
 
 ## Leaderboard
 

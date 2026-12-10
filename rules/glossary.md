@@ -95,8 +95,9 @@ From the most common to the rarest.
 | Friend match | Partita tra amici | A match against one of the Summoner's friends. No Trophies, no rewards. | [game-modes.md](game-modes.md) |
 | Quick match | Partita veloce | A match against a random, recently active Summoner. No Trophies, no rewards. | [game-modes.md](game-modes.md) |
 | Ranked match | Partita classificata | A match that changes Trophies. Both Summoners need a defense deck. | [game-modes.md](game-modes.md) |
-| Challenge | Sfida | A match request that the other Summoner must accept within a time limit. Used in Friend and Quick matches when the opponent has no defense deck. | [game-modes.md](game-modes.md) |
+| Challenge | Sfida | A match request that the other Summoner must accept within a time limit. Used in Friend and Quick matches when the opponent has no valid defense deck or has automatic defense off. | [game-modes.md](game-modes.md) |
 | Rematch | Rivincita | A new match between the same two Summoners right after a match. Friend and Quick only. | [game-modes.md](game-modes.md) |
+| Automatic defense | Difesa automatica | A setting of the Summoner, on by default. When it is off, every Friend and Quick match against them becomes a challenge. | [game-modes.md](game-modes.md) |
 | Opponent list | Lista avversari | The opponents the system offers for a Ranked or Quick match, saved on the server. | [game-modes.md](game-modes.md) |
 | Shield | Scudo | A temporary protection from Ranked attacks, given after many attacks received. It ends if the Summoner attacks in Ranked. | [game-modes.md](game-modes.md) |
 
@@ -107,6 +108,10 @@ From the most common to the rarest.
 | Trophies | Trofei | The ranking score, changed only by Ranked matches. Never below 0. | [ranking.md](ranking.md) |
 | Season | Stagione | A ranking period. At the end of each season Trophies are partly reset. | [ranking.md](ranking.md) |
 | Orbit | Orbita | A ranking tier, set by Trophies. The higher the Orbit, the farther the Ship from the Void. | [ranking.md](ranking.md) |
+| Brink Orbit | Orbita del Bordo | Orbit 1, 0–199 Trophies. | [ranking.md](ranking.md) |
+| Drift Orbit | Orbita della Deriva | Orbit 2, 200–499 Trophies. | [ranking.md](ranking.md) |
+| Halo Orbit | Orbita dell'Alone | Orbit 3, 500–999 Trophies. | [ranking.md](ranking.md) |
+| Zenith Orbit | Orbita dello Zenit | Orbit 4, 1000 Trophies and more. | [ranking.md](ranking.md) |
 | Leaderboard | Classifica | The list of Summoners ordered by Trophies. | [ranking.md](ranking.md) |
 
 ## Economy and trades

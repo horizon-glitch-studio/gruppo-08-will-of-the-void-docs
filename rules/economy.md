@@ -14,21 +14,21 @@ Every reward is a multiple of the daily bonus, so the whole economy is tuned thr
 
 | Reward | Amount | Parameter | Rule |
 | --- | --- | --- | --- |
-| Daily bonus | `[TBD]` Shards | `DAILY_BONUS` | ECO-04 |
-| Invite bonus | `[TBD]` × daily bonus | `INVITE_BONUS_MULTIPLIER` | ECO-10 |
-| Registration bonus | `[TBD]` × daily bonus | `REGISTRATION_BONUS_MULTIPLIER` | ECO-06 |
-| Email verification bonus | `[TBD]` × daily bonus | `EMAIL_BONUS_MULTIPLIER` | ECO-07 |
-| Comeback bonus | 3 × daily bonus `[TEST]` | `COMEBACK_BONUS_MULTIPLIER` | ECO-08 |
-| Season reward | 1 to 10 × daily bonus `[TEST]` | see [ranking.md](ranking.md) | RANK-09 |
-| Orbit reward | `[TBD]` × daily bonus | `ORBIT_REWARD_MULTIPLIER` | RANK-11 |
+| Daily bonus | 100 Shards | `DAILY_BONUS` | ECO-04 |
+| Invite bonus | 5 × daily bonus | `INVITE_BONUS_MULTIPLIER` | ECO-10 |
+| Registration bonus | 6 × daily bonus | `REGISTRATION_BONUS_MULTIPLIER` | ECO-06 |
+| Email verification bonus | 3 × daily bonus | `EMAIL_BONUS_MULTIPLIER` | ECO-07 |
+| Comeback bonus | 3 × daily bonus | `COMEBACK_BONUS_MULTIPLIER` | ECO-08 |
+| Season reward | 1 to 10 × daily bonus | see [ranking.md](ranking.md) | RANK-09 |
+| Orbit reward | 2 × daily bonus | `ORBIT_REWARD_MULTIPLIER` | RANK-11 |
 
-- **ECO-04** A Summoner receives the daily bonus once a day, at the first login of the day.
+- **ECO-04** A Summoner receives the daily bonus once a day, the first time they are on the platform that day: when they log in, when they open the platform while already logged in, or when the day changes while they are online. Playing a match is not needed.
 - **ECO-05** The day follows the Summoner's time zone, set at registration. The time zone can be changed at most once every 30 days (`TIMEZONE_CHANGE_DAYS`).
 - **ECO-06** A Summoner receives the registration bonus once, at registration.
-- **ECO-07** `[TBD]` A Summoner receives a bonus when they verify their email.
-- **ECO-08** A Summoner who logs in after at least 7 days without playing (`COMEBACK_ABSENCE_DAYS`) receives the comeback bonus, on top of the daily bonus.
+- **ECO-07** A Summoner receives the email verification bonus once, when they verify their email.
+- **ECO-08** A Summoner who comes back after at least 7 days without any activity on the platform (`COMEBACK_ABSENCE_DAYS`) receives the comeback bonus, together with the daily bonus.
 - **ECO-09** The comeback bonus can be received at most once every 30 days (`COMEBACK_INTERVAL_DAYS`).
-- **ECO-10** A Summoner who invites another receives the invite bonus when the invited Summoner has verified their email and played 10 matches (`INVITE_MATCHES`) against different opponents, in any mode. Each invited Summoner gives the bonus once.
+- **ECO-10** A Summoner who invites another receives the invite bonus when the invited Summoner has verified their email and played against 10 different opponents (`INVITE_OPPONENTS`), in any mode. Each invited Summoner gives the bonus once.
 
 ## Phase 2
 

@@ -11,20 +11,20 @@ Reference specification of the game rules. It is the single source of truth for 
 | [glossary.md](glossary.md) | Official terms, with the Italian equivalent for the team | Stable | – |
 | [factions.md](factions.md) | Factions, inert factions, advantages and the advantage matrix | Stable | – |
 | [cards-and-rarities.md](cards-and-rarities.md) | Rarities, points, ATK and DEF ranges, Wanderer duration, memory archive | Stable | – |
-| [card-set.md](card-set.md) | Starting card set and the values of every card | Draft | – |
-| [decks.md](decks.md) | Deck constraints, starter deck, defense deck, deck validity | Review | – |
+| [card-set.md](card-set.md) | Starting card set and the values of every card | Stable | – |
+| [decks.md](decks.md) | Deck constraints, starter deck, defense deck, deck validity | Stable | – |
 | [match.md](match.md) | How a match is simulated: clash, rounds, Energy, end of match | Stable | – |
 | [game-modes.md](game-modes.md) | Friend, Quick and Ranked matches, opponent search, shield, rematch, friend limits, tournament (phase 2) | Stable | – |
-| [ranking.md](ranking.md) | Trophies (Elo), seasons, Orbits | Review | 2 |
+| [ranking.md](ranking.md) | Trophies (Elo), seasons, Orbits | Stable | – |
 | [trades.md](trades.md) | Trade rules, minimum collection threshold | Stable | – |
-| [packs.md](packs.md) | Standard and event packs, slots, probabilities, guarantees | Review | 1 |
-| [economy.md](economy.md) | Shards, rewards, conversion to real money (from phase 2) | Review | 7 |
+| [packs.md](packs.md) | Standard and event packs, slots, probabilities, guarantees | Stable | 1 |
+| [economy.md](economy.md) | Shards, rewards, conversion to real money (from phase 2) | Stable | 1 |
 
 ### Reference
 
 | File | Content | Status | Open `[TBD]` |
 | --- | --- | --- | --- |
-| [parameters.md](parameters.md) | Every configurable value, with its status | Stable | (5) |
+| [parameters.md](parameters.md) | Every configurable value, with its status | Stable | – |
 | [brief-compliance.md](brief-compliance.md) | Each requirement of the brief, where it is met, approved deviations | Stable | – |
 
 Status: **Draft** (being written), **Review** (complete, waiting for review), **Stable** (reviewed; changes go through a pull request).
