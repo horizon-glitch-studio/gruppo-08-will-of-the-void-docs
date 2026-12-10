@@ -11,13 +11,13 @@ The Digital Strategy team planned the world, the cards and the first year of Wil
 
 The reference board for story, cards and tone of voice. Sections:
 
-- **A. The story.** One fixed premise for the whole first year: the rules of the world, where novelty comes from without changing the story, and the three voices that tell it (the Void, the Studio, the Wanderers), never mixed.
+- **A. The story.** One fixed premise for the whole first year: the rules of the world, where novelty comes from without changing the story, and the three voices that tell it (the Void, the Studio, the Wanderer creatures), never mixed.
 - **B. Site intro.** The 9 slides shown before the game, each with its animation: from the dark ring of light to the player's ship in front of the Void and the "Answer" button that leads to sign-up.
 - **C. The first year.** A fixed story with 12 independent events of 14 days each, the rhythm that never changes, and how to keep players without new content, using only existing rules.
-- **D. The launch set.** All 66 cards for the first year: 9 for each elemental faction (Lava, Radio, Electro, Matte, Ice, Metal), 6 Gems (Elect) and 6 Noble Gases (Wanderers, only in event packs), with stats and descriptions.
+- **D. The launch set.** The 66 cards of slot 1: 9 for each elemental faction (Lava, Electro, Radio, Ice, Metal, Matte), 6 Gem cards (Elect) and 6 Noble Gas cards (Wanderer, only in event packs), with stats and descriptions. The full set of 100 cards is in [card-set.md](../rules/card-set.md).
 - **E. Tone of voice.** How Will of the Void speaks, with ready-to-use lines for the game and the site.
 - **F. Weekly challenges.** 24 challenges, proposal to validate.
-- **G. Starter deck.** The 30 cards every player gets: for each faction a Captive ×2, a Conscript ×2 and a Soldier ×1, 76 points per faction.
+- **G. Starter deck.** The 30 cards every player gets: for each elemental faction a Captive ×2, a Conscript ×2 and a Soldier ×1, 76 points per faction.
 - **H. From the DGS board.** The parts of the DGS board still valid: how Shards come in and go out, the player journey and where players may leave, the typical editorial week, one story per rarity, the task list by team and date, the ideas to validate or discarded, and the open decisions.
 - **I. Site and battlefield.** Proposals for the site hero (scrolling toward the black hole up to the Play button) and two battlefield layouts, with example clashes.
 - **J. Side profiles.** The cut-out side profile of every creature, by faction, used for the battle screen and the social visuals.
@@ -34,6 +34,6 @@ The first-year ecosystem: how to keep and grow players from M1 to M12, when cred
 6. **Bridge to phase 2.** What is sold from month 13 (premium pass in euro, cosmetics, welcome offers), what to prepare from day one (published odds, Founder title) and why active players, not sign-ups, drive the break-even.
 7. **Who does what, and when.** Tasks by team (DGS, web, software) for the delivery, the pre-launch to M3 and M4 to M12.
 8. **Review and decisions.** What was kept, changed and found inconsistent between documents, and the options for months 8 to 12 (card Mastery, duplicates for the ship workshop, the finale as a hook).
-9. **The launch set.** 66 cards with stats, faction profile and a description of each creature's call, written to generate its sound.
+9. **The launch set.** The 66 cards of slot 1, with stats, faction profile and a description of each creature's call, written to generate its sound.
 10. **No new cards in year one.** The set stays the same until month 13, when the first update arrives.
-11. **One story per rarity.** Captives, Conscripts, Soldiers, Champions and Wanderers, each with its own social format and an example.
+11. **One story per rarity.** Captive, Conscript, Soldier, Champion and Wanderer, each with its own social format and an example.
